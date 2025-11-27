@@ -1,0 +1,17 @@
+#core
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+
+#api
+requests
+httpx
+
+#ai
+langchain
+
+#scrape
+google-search-results
+praw
+serpapi
